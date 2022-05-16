@@ -5,7 +5,8 @@
 |-----|-----|-------|-------|------|------|
 |1.|shruti Kamate|Nipani|Traveling,Music,Dancing,Drawing|computer science|!
 |2.|Anusha kamat|Ghataprabha|reading,singing|Electronics and communication|!
-|3.|Praveen magadum|Paramanandawadi|traveling, playing cricket|Electronics and communication|![IMG_20220326_220449_374(https://userimages.githubusercontent.com/105492995/168551385-6f738451-168b-4362-9019-4214f01f822f.jpg)
+|3.|Praveen magadum|Paramanandawadi|traveling,reading,playing cricket|Electronics and communication|[IMG_20220326_220449_374](https://user-images.githubusercontent.com/105492995/168553048-759e2abe-3cd7-49a3-adc4-f036f2609927.jpg)
+
 
 
 
