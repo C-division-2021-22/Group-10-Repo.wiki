@@ -11,7 +11,7 @@
 |3.|Praveen magadum|kudachi|traveling,reading,playing cricket|Electronics and communication|![image](https://user-images.githubusercontent.com/105493051/168591706-fb57d532-0aff-4b4c-94f2-c80f824d34eb.png)
 
 |4.|Prajwal Patil|Om nagar Belgaum|singing,volleyball,badminton|Computer Science|
-![0bba4412-bdee-474a-a837-01c8d334a89a](https://user-images.githubusercontent.com/105495321/168870760-228d753d-032d-443c-9d58-f61e30e06503.jpg)
+![](![0bba4412-bdee-474a-a837-01c8d334a89a](https://user-images.githubusercontent.com/105495321/168870760-228d753d-032d-443c-9d58-f61e30e06503.jpg))
 
 
 
