@@ -7,5 +7,6 @@
 |2.|Anusha kamat|Ghataprabha|reading,singing|Electronics and communication|![168864886-d3e43c3a-9d77-420f-ba6e-ac6e0c3050a4](https://user-images.githubusercontent.com/105495321/168949838-c880e20d-64c5-43cf-92c6-bb4cdebdb65a.jpg)|
 |3.|Praveen magadum|kudachi|traveling,reading,playing cricket|Electronics and communication|
 ![Remini20210819153134859 1](https://user-images.githubusercontent.com/105492995/168951036-1398a08d-074b-488d-b147-f633f5521ac2.jpg)
+
 |4.|Prajwal Patil|Om nagar Belgaum|singing,volleyball,badminton|Computer Science|![38a04fbd-3960-494d-b026-6832429d346f](https://user-images.githubusercontent.com/105495321/168949501-ac43ba8c-9265-4d6f-9d63-a6915fb00750.jpg)|
 
