@@ -25,6 +25,11 @@
 |8.|should it have a wheels to move?|yes it should have|function|
 |9.|should it contain sensor?|yes it should contain|function|
 |10.|what should be the weight of the machine?|approxmately 120 pounds|constraint|
+|11.|What should be the speed of the motor?|100rpm|function|
+|12.|what should be the height of the machine?|12feet|
+|13.|Should  the machine be automatic or semiautomatic?|automatic|
+|14.|Do you want machine to be of plastic or metal?|metal|
+|15.|Should it have a battery backup?|yes|
 
 
 
@@ -47,7 +52,7 @@
 ## TABLE:3
 |SI.NO|CONSTRAINTS|
 |---------|----------|
-### 1.2.1 Updated problem statement according to the clients objectives,constraints.
+### 1.2.1 Updated problem statement according to the clients objectives, constraints.
 ***
 ### 1.3 Initiate Functions
 ### TABLE:4
