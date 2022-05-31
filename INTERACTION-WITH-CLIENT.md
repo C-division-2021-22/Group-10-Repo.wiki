@@ -28,7 +28,7 @@
 ***
 
 ### 1.1 Identifying the clients objectives
-# Table:2
+# TABLE:2
 |SI.NO|OBJECTIVES|
 |---------|---------|
 
@@ -40,13 +40,13 @@
 # 
 
 
-## Table:3
+## TABLE:3
 |SI.NO|CONSTRAINTS|
 |---------|----------|
 ### 1.2.1 Updated problem statement according to the clients objectives,constraints.
 ***
 ### 1.3 Initiate Functions
-### TABLE:3
+### TABLE:4
 |SI.NO|FUNCTIONS|
 |---------|---------|
 ***
