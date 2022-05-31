@@ -20,7 +20,8 @@
 |3.|should the machine be waterproof?|yes|function|
 |4.|should it sense the type of material?|yes it should sense|function|
 |5.|should the machine be user friendly?|yes|Objective|
-
+|6.|should the machine will be movable or fixed?|machine should be movable|objective|
+|7.|should it display the message when the work is completed?|yes it should display|function|
 
 
 
