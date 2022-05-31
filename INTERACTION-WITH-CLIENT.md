@@ -22,6 +22,9 @@
 |5.|should the machine be user friendly?|yes|Objective|
 |6.|should the machine will be movable or fixed?|machine should be movable|objective|
 |7.|should it display the message when the work is completed?|yes it should display|function|
+|8.|should it have a wheels to move?|yes it should have|function|
+|9.|should it contain sensor?|yes it should contain|function|
+|10.|what should be the weight of the machine?|approxmately 120 pounds|constraint|
 
 
 
