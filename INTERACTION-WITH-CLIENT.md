@@ -53,3 +53,12 @@
 ***
 
 
+
+
+***
+#### ACTIVITY:4
+|SI.NO|FUNCTIONS FROM USER PERSPECTIVE|FUNCTIONS FROM DESIGNER PERSPECTIVE|
+|1.|Automatic foundry machine|indicating the material|
+
+
+
