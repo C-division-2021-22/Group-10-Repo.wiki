@@ -20,3 +20,35 @@
 |3.|should the machine be waterproof?|yes|function|
 |4.|should it sense the type of material?|yes it should sense|function|
 |5.|should the machine be user friendly?|yes|Objective|
+
+
+
+
+
+***
+
+### 1.1 Identifying the clients objectives
+# Table:2
+|SI.NO|OBJECTIVES|
+|---------|---------|
+
+###1.1.1 Updated problem statement according to the clients objectives
+***
+
+
+### 1.2 Identifying clients constraints
+# 
+
+
+## Table:3
+|SI.NO|CONSTRAINTS|
+|---------|----------|
+### 1.2.1 Updated problem statement according to the clients objectives,constraints.
+***
+### 1.3 Initiate Functions
+### TABLE:3
+|SI.NO|FUNCTIONS|
+|---------|---------|
+***
+
+
