@@ -30,7 +30,11 @@
 |13.|Should  the machine be automatic or semiautomatic?|automatic|constraint|
 |14.|Do you want machine to be of plastic or metal?|metal|constraint|
 |15.|Should it have a battery backup?|yes|function|
-
+|16.|What colour machine do you need?|any kind of machine|objective|
+|17.|Do you want handle to hold machine?|yes we want handles to hold it|objective|
+|18.|What is the capacity of the container?|33m^3|objective|
+|19.|How many items it should clean in one go?|one item|constraint|
+|20.|should it dispense any chemical to clean?|yes it should dispense|objective|
 
 
 
