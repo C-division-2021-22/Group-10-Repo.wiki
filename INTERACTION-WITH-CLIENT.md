@@ -84,10 +84,13 @@
 |5.|should it contain sensor?|
 |6.|what should be the speed of motor?|
 
- 
+
+ ***
 
 
+### Final problem statement based on clients objectives,constraints.
+**_Design a userfriendly automatic portable foundry cleaning machine which can separate ferrous,non-ferrous particles and should have main standards of hygiene. The size of machine should be 3 cubic feet and the machine should display the message at start and end of process. the machine should run on a continous power supply and should have battery backup of 3hrs.the wholr cost of the machine should not exceed than 4000 rupees.
 ***
 
-
+*** 
 
