@@ -4,13 +4,10 @@
 
 
 ### TEAM MEMBERS:
-|-------|-------|
-|SI.NO|NAME|
-|1.|Praveen| 
-|2.|Prajwal|
-|3.|Shruti|
-|4.|Anusha|
-
+1. Praveen
+2. Prajwal
+3. Shruti
+4. Anusha
 
 ***
 
