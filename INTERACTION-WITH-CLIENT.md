@@ -44,6 +44,14 @@
 # TABLE:2
 |SI.NO|OBJECTIVES|
 |---------|---------|
+|1.|should the machine be user friendly?|
+|2.|should the machine will be movable or fixed?|
+|3.|should the machine will be automatic or semiautomatic?|
+|4.|do you want machine to be plastic or metal?|
+|5.|which color machine you need?|
+|6.|do you want handles to hold it?|
+|6.|what is the capacity of container?|
+|7.|should it dispense any chemical to clean?|
 
 ###1.1.1 Updated problem statement according to the clients objectives
 ***
