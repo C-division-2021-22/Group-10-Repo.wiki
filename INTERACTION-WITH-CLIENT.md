@@ -64,6 +64,13 @@
 ## TABLE:3
 |SI.NO|CONSTRAINTS|
 |---------|----------|
+|1.|What should be the size of the machine?|
+|2.|What is the budget of the machine?|
+|3.|what should be the weight of machine?|
+|4.|what should be the height of machine?|
+|5.|should it have a battery backup?|
+|6.|how many items it should clean it one go?|
+
 ### 1.2.1 Updated problem statement according to the clients objectives, constraints.
 ***
 ### 1.3 Initiate Functions
