@@ -70,9 +70,14 @@
 ### TABLE:4
 |SI.NO|FUNCTIONS|
 |---------|---------|
-***
+|1.|should the machine be waterproof?|
+|2.|should it sense the type of material?|
+|3.|should it display message when the work is completed?|
+|4.|should it have wheels to move?|
+|5.|should it contain sensor?|
+|6.|what should be the speed of motor?|
 
-
+ 
 
 
 ***
