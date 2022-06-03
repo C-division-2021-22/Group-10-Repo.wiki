@@ -15,13 +15,13 @@
 |Design objectives|Weights|Vaccum cleaner|cleaner with wheels|Portable vaccum cleaner|semiautomatic machine|
 |-----------------|-------|--------------|-------------------|-----------------------|---------------------|
 |Aesthetics|6|+|Datum|-|-|
-|Cost|4|-|Datum|-|0|
+|Cost|4|-|Datum|+|0|
 |Safety|8|++|Datum|+|+|
 |Ease of use|6|+|Datum|+|-|
-|portability|10|--|Datum|-|+|
+|portability|10|--|Datum|+|+|
 |use of standard parts|10|+|Datum|-|+|
-|Score(+)|
-|Score(-)|
-|Total|
+|Score(+)||38||28|28|
+|Score(-)||24||16|12|
+|Total||14||12|16|
 
 
