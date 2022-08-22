@@ -1,3 +1,13 @@
 1 . Making Robotic arm using DC-Motor
 
 ![ezgif com-gif-maker (6)](https://user-images.githubusercontent.com/105492995/185938628-5ed038fd-6109-4a35-a0b0-3fa0b82045ba.gif)
+
+2. Working of Servo motor and stepper motor
+
+![ezgif com-gif-maker (7)](https://user-images.githubusercontent.com/105492995/185941840-8790e74e-12b0-4be7-a833-15b0bd78ab1c.gif)
+
+3. LED Blinking Activity
+
+![ezgif com-gif-maker (8)](https://user-images.githubusercontent.com/105492995/185942476-c91d98d9-5d81-4fa3-99c2-bad416e1c16a.gif)
+
+4. 
