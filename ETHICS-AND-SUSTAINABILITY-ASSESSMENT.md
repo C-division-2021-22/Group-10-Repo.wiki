@@ -14,6 +14,14 @@
 
 ![ezgif com-gif-maker (9)](https://user-images.githubusercontent.com/105492995/185945584-a05b40d8-4476-44be-b4a3-a4d6d3888d81.gif)
 
+5. Load carrying capacity of DC-motor
+
+![ezgif com-gif-maker (10)](https://user-images.githubusercontent.com/105492995/185946410-30bab8f6-acb3-4be9-8e1c-0e13fd6f221b.gif)
+
+6. Building robotic arm
+
+Uploading ezgif.com-gif-maker (3).mp4…
+
 
 
 
