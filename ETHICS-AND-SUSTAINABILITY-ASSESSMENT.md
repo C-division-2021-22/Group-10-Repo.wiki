@@ -34,8 +34,7 @@
 |SI NO | NAME | PHOTO |PHOTO |
 |------|------|-------|------|
 |1.| Praveen |![WhatsApp Image 2022-08-22 at 10 32 33 PM](https://user-images.githubusercontent.com/105492995/185979565-ce558d97-0e3f-4064-b30d-58a009e9d4cd.jpeg)[WhatsApp Image 2022-08-22 at 10 32 32 PM](https://user-images.githubusercontent.com/105492995/185979615-03f340ef-6b9e-4703-ba03-d805e0e6855b.jpeg)|
-|2.|Anusha|
-![IMG_20220822_232646](https://user-images.githubusercontent.com/105493306/185989156-30761be3-5219-418e-940e-4a637ed376ba.jpg)|
+|2.|Anusha|![IMG_20220822_232646](https://user-images.githubusercontent.com/105493306/185989156-30761be3-5219-418e-940e-4a637ed376ba.jpg)|
 ![Uploading IMG_20220822_203549.jpg…]()|
 
 
