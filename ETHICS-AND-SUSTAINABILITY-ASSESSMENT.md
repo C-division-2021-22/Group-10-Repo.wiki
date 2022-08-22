@@ -20,7 +20,12 @@
 
 6. Building robotic arm
 
-Uploading ezgif.com-gif-maker (3).mp4…
+![ezgif com-gif-maker (11)](https://user-images.githubusercontent.com/105492995/185949953-7d83f0e0-3670-47dc-89da-1e31ca5ca3c8.gif)
+
+
+
+
+
 
 
 
