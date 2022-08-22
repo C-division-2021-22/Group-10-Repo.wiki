@@ -1,4 +1,4 @@
-1 . Making Robotic arm using DC-Motor
+1 . Linkage mechanism using DC-Motor
 
 ![ezgif com-gif-maker (6)](https://user-images.githubusercontent.com/105492995/185938628-5ed038fd-6109-4a35-a0b0-3fa0b82045ba.gif)
 
@@ -10,4 +10,7 @@
 
 ![ezgif com-gif-maker (8)](https://user-images.githubusercontent.com/105492995/185942476-c91d98d9-5d81-4fa3-99c2-bad416e1c16a.gif)
 
-4. 
+4. DC motor connection with Relay
+
+
+
