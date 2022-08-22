@@ -29,8 +29,12 @@
 
 ![ezgif com-gif-maker (11)](https://user-images.githubusercontent.com/105492995/185949953-7d83f0e0-3670-47dc-89da-1e31ca5ca3c8.gif)
 
+8. Finding the carbon footprint
 
+     1. Praveen
 
+     ![WhatsApp Image 2022-08-22 at 10 32 33 PM](https://user-images.githubusercontent.com/105492995/185978218-e50fd7af-d2f4-47a8-82ce-7bb986f904cd.jpeg)
+     ![WhatsApp Image 2022-08-22 at 10 32 32 PM](https://user-images.githubusercontent.com/105492995/185978233-e9b16e5c-d4a0-446f-80ea-a2d0c3d20598.jpeg)
 
 
 
