@@ -12,5 +12,9 @@
 
 4. DC motor connection with Relay
 
+![ezgif com-gif-maker (9)](https://user-images.githubusercontent.com/105492995/185945584-a05b40d8-4476-44be-b4a3-a4d6d3888d81.gif)
+
+
+
 
 
