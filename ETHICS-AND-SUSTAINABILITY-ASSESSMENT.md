@@ -32,7 +32,8 @@
 8. Finding the carbon footprint
 
    1. Praveen 
-   |![WhatsApp Image 2022-08-22 at 10 32 33 PM](https://user-images.githubusercontent.com/105492995/185978590-abc05f0a-5f96-44c4-94c6-8d133cf2ff55.jpeg)|
+|    |      |
+|![WhatsApp Image 2022-08-22 at 10 32 33 PM](https://user-images.githubusercontent.com/105492995/185978590-abc05f0a-5f96-44c4-94c6-8d133cf2ff55.jpeg)|
 ![WhatsApp Image 2022-08-22 at 10 32 32 PM](https://user-images.githubusercontent.com/105492995/185978731-a7d63403-b075-4da9-afa6-0e542eee3433.jpeg)|
 
 
